@@ -1,0 +1,17 @@
+# Виртуальное окружение
+venv/
+env/
+
+# База данных
+
+
+# Кэш Python
+__pycache__/
+*.pyc
+db.sqlite3
+# Миграции (по желанию)
+# */migrations/
+
+# IDE
+.vscode/
+.idea/
